@@ -7,7 +7,7 @@
 (<a href=mailto:stefan.erhardt@fau.de target=-blank >stefan.erhardt@fau.de</a>)- Romano Giannetti (<a href=mailto:romano.giannetti@gmail.com target=-blank >romano.giannetti@gmail.com</a>)" />
 <meta name="generator" content="LaTeX Lwarp package" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CircuiTikZ-version 1.8.7-unreleased (2026/06/05) — Changelog and Release Notes</title>
+<title>CircuiTikZ-version 1.8.7 (2026/09/12) — Changelog and Release Notes</title>
 <link rel="stylesheet" type="text/css" href="ctikzcss.css" />
 
 <script>
@@ -240,7 +240,7 @@ Home</a></nav>
 
 <p>
 <span class="sidetocthetitle">CircuiTi<em>k</em>Z<br />
-version 1.8.7-unreleased (2026/06/05)</span>
+version 1.8.7 (2026/09/12)</span>
 </p>
 
 <p>
@@ -827,7 +827,7 @@ Index</a>
 <section class="textbody">
 
 <h1>CircuiTi<em>k</em>Z<br />
-version 1.8.7-unreleased (2026/06/05)</h1>
+version 1.8.7 (2026/09/12)</h1>
 
 <!--MathJax customizations:-->
 <div data-nosnippet
@@ -1429,10 +1429,10 @@ The major changes among the different CircuiTikZ versions are listed here. See <
 
 <li>
 <p>
-<span class="listmarker">•</span> Version 1.8.7 (unreleased)
+<span class="listmarker">•</span> Version 1.8.7 (2026-09-12)
 </p>
 <p>
-Quite a bit of work on the <a href="https://rmano.github.io/circuitikz/index.html" target="_blank" >HTML version of the manual</a>, and a new three-phase symbol.
+Quite a bit of work on the <a href="https://rmano.github.io/circuitikz/index.html" target="_blank" >HTML version of the manual</a>, and a new three-phase symbol. Also fixes a bit of manual formatting and a wrong anchor that no one used&#x2026;
 </p>
 <ul class="itemize" style="list-style-type:none">
 
@@ -1445,7 +1445,14 @@ Quite a bit of work on the <a href="https://rmano.github.io/circuitikz/index.htm
 <li>
 
 <p>
-<span class="listmarker">–</span> Minor fixes to the manual formatting: avoid overfull lines, change the voltage direction table code to play nicer with the html code, and fix code snippet rendering.
+<span class="listmarker">–</span> Fix <kbd>nogate</kbd> anchor on some transistors <a href="https://github.com/circuitikz/circuitikz/issues/949" target="_blank" >(without gates, but well&#x2026;)</a>
+</p>
+
+</li>
+<li>
+
+<p>
+<span class="listmarker">–</span> Minor fixes to the manual formatting: avoid overfull lines, change the voltage direction table code to play nicer with the html code, improve some examples, and fix code snippet rendering.
 </p>
 </li>
 </ul>
@@ -2553,7 +2560,6 @@ Minor release: fixes to the manual, and a new component (Shockley diodes).
 <p>
 <span class="listmarker">–</span> Merging changes to fix the language in the manual (thanks to Charles B. Cameron, user <kbd>@cameroncb1</kbd> on GitHub)
 </p>
-
 </li>
 <li>
 
@@ -3716,6 +3722,7 @@ in similar way for all the options, too.
 
 </li>
 <li>
+
 <p>
 <span class="listmarker">–</span> added transformer sources with optional vector groups for three-phase networks by <kbd>@olfline</kbd> on Github
 </p>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="46.998" height="12.916" viewBox="0 0 46.998 12.916">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="46.998pt" height="12.916pt" viewBox="0 0 46.998 12.916">
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -32,7 +32,7 @@
 <path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 0.015625 6.910156 L 0.015625 12.863281 L 12.664062 6.910156 L 0.015625 0.960938 Z M 0.015625 6.910156 "/>
 </g>
 <g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(100%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 1.408219 0.00184375 C 1.408219 0.779187 0.779313 1.408094 -0.0019375 1.408094 C -0.779281 1.408094 -1.408187 0.779187 -1.408187 0.00184375 C -1.408187 -0.779406 -0.779281 -1.408313 -0.0019375 -1.408313 C 0.779313 -1.408313 1.408219 -0.779406 1.408219 0.00184375 Z M 1.408219 0.00184375 " transform="matrix(1, 0, 0, -1, 12.666, 6.912)"/>
+<path fill="none" stroke-width="0.39851" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(100%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 1.408219 0.00184375 C 1.408219 0.779187 0.779313 1.408094 -0.0019375 1.408094 C -0.779281 1.408094 -1.408187 0.779187 -1.408187 0.00184375 C -1.408187 -0.779406 -0.779281 -1.408313 -0.0019375 -1.408313 C 0.779313 -1.408313 1.408219 -0.779406 1.408219 0.00184375 Z M 1.408219 0.00184375 " transform="matrix(1, 0, 0, -1, 12.666, 6.912)"/>
 </g>
 <g fill="rgb(100%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-0-0" x="22.909" y="9.62"/>
@@ -46,5 +46,5 @@
 <use xlink:href="#glyph-0-4" x="43.647387" y="9.62"/>
 </g>
 </g>
-<path fill="none" stroke-width="0.19925" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(100%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 1.607438 0.00184375 L 9.544938 0.00184375 " transform="matrix(1, 0, 0, -1, 12.666, 6.912)"/>
+<path fill="none" stroke-width="0.19926" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(100%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 1.607438 0.00184375 L 9.544938 0.00184375 " transform="matrix(1, 0, 0, -1, 12.666, 6.912)"/>
 </svg>

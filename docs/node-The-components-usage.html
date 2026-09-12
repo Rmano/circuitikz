@@ -7,7 +7,7 @@
 (<a href=mailto:stefan.erhardt@fau.de target=-blank >stefan.erhardt@fau.de</a>)- Romano Giannetti (<a href=mailto:romano.giannetti@gmail.com target=-blank >romano.giannetti@gmail.com</a>)" />
 <meta name="generator" content="LaTeX Lwarp package" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CircuiTikZ-version 1.8.7-unreleased (2026/06/05) — The components: usage</title>
+<title>CircuiTikZ-version 1.8.7 (2026/09/12) — The components: usage</title>
 <link rel="stylesheet" type="text/css" href="ctikzcss.css" />
 
 <script>
@@ -240,7 +240,7 @@ Home</a></nav>
 
 <p>
 <span class="sidetocthetitle">CircuiTi<em>k</em>Z<br />
-version 1.8.7-unreleased (2026/06/05)</span>
+version 1.8.7 (2026/09/12)</span>
 </p>
 
 <p>
@@ -827,7 +827,7 @@ Index</a>
 <section class="textbody">
 
 <h1>CircuiTi<em>k</em>Z<br />
-version 1.8.7-unreleased (2026/06/05)</h1>
+version 1.8.7 (2026/09/12)</h1>
 
 <!--MathJax customizations:-->
 <div data-nosnippet
@@ -1620,10 +1620,10 @@ generic
 ><!--
    90
  120 60
-  150 30
+ 150 30
 resistor
-   1800
-  210 330
+  1800
+ 210 330
  240 300
    270
 --><img
@@ -1635,15 +1635,15 @@ resistor
     id="lateximage-circuitikzmanual-41"
     class="lateximagesource"
 ><!--
-    90
+     90
    1206030
 fulldiode
   150
- 180     0
- 210
-  240 330
-     300
-   270
+ 180      0
+  210
+   240 330
+      300
+     270
 --><img
     src="circuitikzmanual-images/image-41.svg"
     alt="(-tikz-&nbsp;diagram)"
@@ -1704,14 +1704,14 @@ class="verb">\ctikzset{bipoles/border margin=1}</span> will make the border anch
     id="lateximage-circuitikzmanual-44"
     class="lateximagesource"
 ><!--
-    90
- 120 60
- 150 30
+   90
+120 60
+150 30
 generic
-  180 0
- 210 330
- 240 300
-   270
+ 180 0
+210 330
+240 300
+  270
 --><img
     src="circuitikzmanual-images/image-44.svg"
     alt="(-tikz-&nbsp;diagram)"
@@ -1738,13 +1738,13 @@ resistor
     id="lateximage-circuitikzmanual-46"
     class="lateximagesource"
 ><!--
-    90
-  12060
-  150 30
+     90
+  1206030
+ 150
 fulldiode
- 180   0
- 210   330
-  240300
+180       0
+ 210
+  240300330
     270
 --><img
     src="circuitikzmanual-images/image-46.svg"
@@ -1777,9 +1777,9 @@ capacitivesens
        90
       120
        60
-     180
-      300
+     1800
       150
+      30
     210
      240330
        300
@@ -1865,7 +1865,7 @@ In the last (green) example, you can see a workaround using local path and the k
 <span
     class="fcolorbox"
     style="border:1pt solid #00FFFF ; padding:6pt ; background:#FFFFFF"
->Plotted using Ti<em>k</em>Z version 3.1.11a and CircuiTi<em>k</em>Z version 1.8.7-unreleased.<br />
+>Plotted using Ti<em>k</em>Z version 3.1.12 and CircuiTi<em>k</em>Z version 1.8.7.<br />
 
 <span
     id="lateximage-circuitikzmanual-49"
@@ -2738,9 +2738,11 @@ to “un-rotate” the text of nodes drawn with, respectively, <kbd>xscale=-1</k
 
 
 
-+        +
++
+         +
  OA3   OA4
-−        −
+−
+         −
 --><img
     src="circuitikzmanual-images/image-69.svg"
     alt="(-tikz-&nbsp;diagram)"
@@ -3999,14 +4001,8 @@ Finally, if you want to rotate the pic (warning: lightly tested!) remember that 
     id="lateximage-circuitikzmanual-89"
     class="lateximagesource"
 ><!--
-              B
-          A
-
-
-
-
-              R
-      R
+          A   B
+      R       R
 R1
 
 

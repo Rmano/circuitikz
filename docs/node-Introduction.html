@@ -7,7 +7,7 @@
 (<a href=mailto:stefan.erhardt@fau.de target=-blank >stefan.erhardt@fau.de</a>)- Romano Giannetti (<a href=mailto:romano.giannetti@gmail.com target=-blank >romano.giannetti@gmail.com</a>)" />
 <meta name="generator" content="LaTeX Lwarp package" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CircuiTikZ-version 1.8.7-unreleased (2026/06/05) — Introduction</title>
+<title>CircuiTikZ-version 1.8.7 (2026/09/12) — Introduction</title>
 <link rel="stylesheet" type="text/css" href="ctikzcss.css" />
 
 <script>
@@ -240,7 +240,7 @@ Home</a></nav>
 
 <p>
 <span class="sidetocthetitle">CircuiTi<em>k</em>Z<br />
-version 1.8.7-unreleased (2026/06/05)</span>
+version 1.8.7 (2026/09/12)</span>
 </p>
 
 <p>
@@ -827,7 +827,7 @@ Index</a>
 <section class="textbody">
 
 <h1>CircuiTi<em>k</em>Z<br />
-version 1.8.7-unreleased (2026/06/05)</h1>
+version 1.8.7 (2026/09/12)</h1>
 
 <!--MathJax customizations:-->
 <div data-nosnippet
@@ -1648,7 +1648,7 @@ on a <em>best effort</em> base.
 </p>
 
 <p>
-This manual has been typeset with CircuiTi<em>k</em>Z 1.8.7-unreleased (2026/06/05) on Ti<em>k</em>Z 3.1.11a (2025-08-29).
+This manual has been typeset with CircuiTi<em>k</em>Z 1.8.7 (2026/09/12) on Ti<em>k</em>Z 3.1.12 (2026-08-01), using global options <kbd>[RPvoltages, siunitix]</kbd>.
 </p>
 <!--
 ...... subsection Incompatible packages ......
@@ -1703,6 +1703,12 @@ Finally, the Ti<em>k</em>Z library <kbd>bending</kbd> is loaded by the package, 
 <p>
 At the Friedrich-Alexander-Universita&#x0308;t, a group of developers are implementing a graphical user interface to draw circuits with CircuiTi<em>k</em>Z. You can find more information <a href="https://github.com/circuitikz/circuitikz/issues/782"
 target="_blank" >in this GitHub issue</a> or, better, on their <a href="https://circuit2tikz.tf.fau.de/" target="_blank" >main site</a>. You can try out the GUI <a href="https://circuit2tikz.tf.fau.de/designer/" target="_blank" >here</a>.
+</p>
+
+<p>
+A group at the University of Colorado Colorado Springs (UCCS) are building a cross-platform desktop editor called <a href="https://github.com/whileman133/Heaviside" target="_blank" >Heaviside</a> to draw circuit diagrams with CircuiTi<em>k</em>Z. You draw
+the schematic on a grid and it generates the corresponding CircuiTi<em>k</em>Z code, with a live preview of the compiled figure. It integrates into <span class="latexlogofont"><span class="latexlogo">L<span class="latexlogosup">a</span>T<span
+class="latexlogosub">e</span>X</span></span>, Overleaf, and LyX workflows. More information and downloads are on its <a href="https://github.com/whileman133/Heaviside" target="_blank" >GitHub page</a>.
 </p>
 <!--
 ...... subsubsection Extension packages ......
@@ -2348,7 +2354,8 @@ href="node-The-components-usage.html#sec:styling">3.3</a>) for the remaining opt
 </p>
 
 <p>
-The standard options are set by historical reason, and reflect the preferences of the author that introduced them. For example you get this:
+The standard options are set by historical reason, and reflect the preferences of the author that introduced them. For example you get this (the default voltage orientation, see&nbsp;<a href="node-Labels-voltages-currents.html#curr-and-volt">5.2</a>, is
+<kbd>noold</kbd>) :
 </p>
 
 <p>
@@ -2412,8 +2419,8 @@ Feel free to load the package with your own cultural options:
 </tr>
 
 <tr class="hline">
-<td class="tdl"><span class="verb">\usepackage[american]{circuitikz}</span></td>
-<td class="tdl"><span class="verb">\usemodule[circuitikz][american]</span></td>
+<td class="tdl"><span class="verb">\usepackage[american, RPvoltages]{circuitikz}</span></td>
+<td class="tdl"><span class="verb">\usemodule[circuitikz][american, RPvoltages]</span></td>
 </tr>
 
 <tr class="tbrule" aria-hidden="true">
@@ -2432,7 +2439,6 @@ Feel free to load the package with your own cultural options:
 <a id="circuitikzmanual-autopage-65"></a>
 <pre class="programlisting">
 \begin{circuitikz}
-    [circuitikz/voltage=american, circuitikz/resistor=american] &percnt; line not printed
     \draw (0,0) to[R=2&lt;\ohm&gt;, i=?, v=84&lt;\volt&gt;] (2,0) --
     (2,2) to[V&lt;=84&lt;\volt&gt;] (0,2)
     -- (0,0);
@@ -2456,8 +2462,9 @@ Feel free to load the package with your own cultural options:
     id="lateximage-circuitikzmanual-7"
     class="lateximagesource"
 ><!--
-    +
     −
+    +
+
     84 V
 
     2Ω

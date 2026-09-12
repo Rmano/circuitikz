@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="63.063" height="64.072" viewBox="0 0 63.063 64.072">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="63.062pt" height="64.072pt" viewBox="0 0 63.062 64.072">
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0 6 L 57 6 L 57 63.609375 L 0 63.609375 Z M 0 6 "/>
@@ -12,13 +12,13 @@
 </clipPath>
 </defs>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.0014375 -0.00125 L 22.393094 -0.00125 M 34.299344 -0.00125 L 56.693875 -0.00125 L 56.693875 -16.442656 M 56.693875 -40.25125 L 56.693875 -56.692656 " transform="matrix(1, 0, 0, -1, -0.4595, 6.905)"/>
+<path fill="none" stroke-width="0.39851" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.0009375 -0.00125 L 22.393594 -0.00125 M 34.299844 -0.00125 L 56.694375 -0.00125 L 56.694375 -16.442656 M 56.694375 -40.25125 L 56.694375 -56.692656 " transform="matrix(1, 0, 0, -1, -0.46, 6.905)"/>
 </g>
-<path fill="none" stroke-width="0.797" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 28.346219 5.951875 C 25.057156 5.951875 22.393094 3.287812 22.393094 -0.00125 C 22.393094 -3.286406 25.057156 -5.954375 28.346219 -5.954375 C 31.635281 -5.954375 34.299344 -3.286406 34.299344 -0.00125 C 34.299344 3.287812 31.635281 5.951875 28.346219 5.951875 Z M 28.346219 5.951875 " transform="matrix(1, 0, 0, -1, -0.4595, 6.905)"/>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 28.346719 5.951875 C 25.057656 5.951875 22.393594 3.287812 22.393594 -0.00125 C 22.393594 -3.286406 25.057656 -5.954375 28.346719 -5.954375 C 31.635781 -5.954375 34.299844 -3.286406 34.299844 -0.00125 C 34.299844 3.287812 31.635781 5.951875 28.346719 5.951875 Z M 28.346719 5.951875 " transform="matrix(1, 0, 0, -1, -0.46, 6.905)"/>
 <g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="0.797" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 56.693875 -40.25125 C 59.982938 -40.25125 62.647 -37.587188 62.647 -34.298125 C 62.647 -31.012969 59.982938 -28.345 56.693875 -28.345 C 53.404813 -28.345 50.74075 -31.012969 50.74075 -34.298125 C 50.74075 -37.587188 53.404813 -40.25125 56.693875 -40.25125 Z M 56.693875 -40.25125 " transform="matrix(1, 0, 0, -1, -0.4595, 6.905)"/>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 56.694375 -40.25125 C 59.979531 -40.25125 62.6475 -37.587188 62.6475 -34.298125 C 62.6475 -31.012969 59.979531 -28.345 56.694375 -28.345 C 53.405313 -28.345 50.74125 -31.012969 50.74125 -34.298125 C 50.74125 -37.587188 53.405313 -40.25125 56.694375 -40.25125 Z M 56.694375 -40.25125 " transform="matrix(1, 0, 0, -1, -0.46, 6.905)"/>
 </g>
 <g clip-path="url(#clip-2)">
-<path fill="none" stroke-width="0.797" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 56.693875 -28.345 C 59.982938 -28.345 62.647 -25.680938 62.647 -22.395781 C 62.647 -19.106719 59.982938 -16.442656 56.693875 -16.442656 C 53.404813 -16.442656 50.74075 -19.106719 50.74075 -22.395781 C 50.74075 -25.680938 53.404813 -28.345 56.693875 -28.345 Z M 56.693875 -28.345 " transform="matrix(1, 0, 0, -1, -0.4595, 6.905)"/>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 56.694375 -28.345 C 59.979531 -28.345 62.6475 -25.680938 62.6475 -22.391875 C 62.6475 -19.106719 59.979531 -16.442656 56.694375 -16.442656 C 53.405313 -16.442656 50.74125 -19.106719 50.74125 -22.391875 C 50.74125 -25.680938 53.405313 -28.345 56.694375 -28.345 Z M 56.694375 -28.345 " transform="matrix(1, 0, 0, -1, -0.46, 6.905)"/>
 </g>
 </svg>

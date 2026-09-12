@@ -7,7 +7,7 @@
 (<a href=mailto:stefan.erhardt@fau.de target=-blank >stefan.erhardt@fau.de</a>)- Romano Giannetti (<a href=mailto:romano.giannetti@gmail.com target=-blank >romano.giannetti@gmail.com</a>)" />
 <meta name="generator" content="LaTeX Lwarp package" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CircuiTikZ-version 1.8.7-unreleased (2026/06/05) — The components: list</title>
+<title>CircuiTikZ-version 1.8.7 (2026/09/12) — The components: list</title>
 <link rel="stylesheet" type="text/css" href="ctikzcss.css" />
 
 <script>
@@ -240,7 +240,7 @@ Home</a></nav>
 
 <p>
 <span class="sidetocthetitle">CircuiTi<em>k</em>Z<br />
-version 1.8.7-unreleased (2026/06/05)</span>
+version 1.8.7 (2026/09/12)</span>
 </p>
 
 <p>
@@ -827,7 +827,7 @@ Index</a>
 <section class="textbody">
 
 <h1>CircuiTi<em>k</em>Z<br />
-version 1.8.7-unreleased (2026/06/05)</h1>
+version 1.8.7 (2026/09/12)</h1>
 
 <!--MathJax customizations:-->
 <div data-nosnippet
@@ -9241,9 +9241,8 @@ You can do the same with the <kbd>american controlled voltage sources</kbd>, sub
 
 
 +            ⊕
-
-−
     V        ⊖
+−
 --><img
     src="circuitikzmanual-images/image-324.svg"
     alt="(-tikz-&nbsp;diagram)"
@@ -9297,129 +9296,26 @@ horizontal. With <kbd>auto</kbd>, the symbols are drawn in the same way as <kbd>
     id="lateximage-circuitikzmanual-325"
     class="lateximagesource"
 ><!--
-                                                                                                    +
-          +                                                          +
-
-
-
-
-                                     −+
-      +                                                          +
-                                                                                               +         +
-
-
-
-
-                                 +
-              +                                                          +
-                                                                                                    −
-          −
-
-
-
-
-                                          +
-     −                                                               −
-                                                                −
-                                                                                                −       −
-
-
-
-
-                                 −
-               −                                                          −
-
-
-
-
-                                          −
-                                                  +                               +    +                         +
-
-
-
-
+          −                                                          −                              +
+     −    +    −                 +   −+   +                     −    +    −                    +    −    +
+      +       +                  −        −                      +       +                      −       −
 +
-
-
-
-
-                    +
-                         +                              +
-                                                                                           −                 −
-
-
-
-
- −
-
-
-
-
-                   −
-                             −                −             −                 −
-
-                                                  −+                              −+   +−                    −+
-                        −+                             −+
-
-
-
-
-+
-−
-
-
-
-
-                   −
-                   +
+ −                 −
+                    +    +                        +     +                         +    +                         +
                              −                −             −                 −            −                 −
-                        +                         +    +                          +
-
-
 
 −
++                  −
+                   +    −+                        −+   −+                         −+   +−                    −+
 
-
-
-
-                    −
-                                                                                       +                         +
-
- +
-
-
-
-
-                   +
-      −                                                          −                              −       −
-
-
-
-
-                                 −
-              −                                                          −
-
-
-
-
-                                          −
+                             −                −             −                 −            −                 −
+−
+ +                 +
+                    −   +                         +    +                          +    +                         +
+      −       −                  −        −                      −       −                      −       −
      +    −                                                     +    −                         +    −    +
-
-
-
-
-                                     −+
-               +                                                          +
-
-
-
-
-                                 +
-
-
-
-
-                                          +
+               +                     −+                                   +
+                                 +        +
           +                                                          +                              +
 --><img
     src="circuitikzmanual-images/image-325.svg"
@@ -10860,15 +10756,13 @@ style is <a id="LWRindex-529"></a><kbd>straight instruments</kbd>).
     class="lateximagesource"
 ><!--
     A
+
+
+
 A
 
 
-    A
-
-
-
-
-        A
+    A   A
 --><img
     src="circuitikzmanual-images/image-352.svg"
     alt="(-tikz-&nbsp;diagram)"
@@ -26005,9 +25899,9 @@ You can also build generic double bipoles<sup>111</sup><a id="circuitikzmanual-a
                      north
              Av
 
-                  +          east
-N-L.south         −
 
+                  −          east
+N-L.south         +
                       N-R.west
             center
 --><img
@@ -26821,8 +26715,9 @@ By default, the left component is a generic impedance, and the right one is an (
 north west                north east
                   text
 
-                      +
-    west              −    east
+
+                      −
+    west              +    east
              center
 
 
@@ -26841,8 +26736,9 @@ south west                south east
 north west           north east
              text
 
-                 +
-    west         −    east
+
+                 −
+    west         +    east
         center
 
 
@@ -26871,11 +26767,11 @@ The other anchors behave similarly to the transistor’s ones; you also have acc
             inner dot A1                         outer dot B1
                                                                      base
                inner dot B1                        T-R.a                             T-R.b
-               +                             +
-T-L.south                                             T-R.south
-                                                                            −          T-R.north
+               −                             −                              −
+T-L.south
+               +                             +        T-R.south
                                                                             +
-               −                             −
+                                                                                       T-R.north
                inner dot B2                        T-R.b                             T-R.a
 
             inner dot A2                         outer dot B2
@@ -32615,6 +32511,7 @@ This is useful if you need to draw a generic port, like the one following here:
     class="lateximagesource"
 ><!--
 ...
+
 Pn
 --><img
     src="circuitikzmanual-images/image-894.svg"
@@ -33805,6 +33702,8 @@ In addition to the specific parameters, you can also apply to these ports the bo
     class="lateximagesource"
 ><!--
 ...
+
+
 Pn
 --><img
     src="circuitikzmanual-images/image-915.svg"
@@ -34952,31 +34851,11 @@ Normally the symbols on the flip-flop are un-rotated when you rotate the symbol,
 ><!--
     SET
 J         Q
-               Q    Q
+               Q    Q           Q   Q
+              SET   RST   SET           RST
 
 
-
-
-                                Q
-
-
-
-
-                                    Q
-                                        RST
-                          SET
-              SET   RST
-
-
-
-
-                                    K
-               J    K
-
-
-
-
-                                J
+               J    K           J   K
 K         Q
     RST
 --><img
@@ -35382,15 +35261,11 @@ In designing the shape there are several parameters to be taken into account. In
 
 
           inset Rh
+
+
+
                       w
-
-
-
-
 inset w
-
-
-
 
                 Rh
 --><img
@@ -35805,12 +35680,8 @@ id="LWRindex-1180"></a><kbd>muxdemux/inner label sep</kbd> to set both at the sa
 left1                                                   t1
 
 
-
-
-                                        chip
          chip        r1
-
-
+                                        chip
 left2                     b2                            t2
 
                 b2                      r1
@@ -35819,42 +35690,15 @@ left2                     b2                            t2
 
 
     t1          t2
+                                left2           left1
+left1                                                   t1
 
 
-
-
-                                left2
-
-
-
-
-                                                left1
-
-                                                        t1
-left1
-
-
-
-
-                                        chip
          chip        r1
+                                        chip
+left2                     b2                            t2
 
-
-
-
-                          b2
-
-
-
-
-                                                        t2
-left2
-
-
-
-
-                                         r1
-                b2
+                b2                       r1
 --><img
     src="circuitikzmanual-images/image-957.svg"
     alt="(-tikz-&nbsp;diagram)"
@@ -35994,12 +35838,9 @@ lu1                             bl1                                             
     left1                                                                  t1
 ld1                             br1                                             tr1
 
-
-
-
-                                                        chip
-            chip     r1
+            chip                                        chip
                           ru1
+                     r1
                           rd1
 lu2                             bl2                                             tl2
     left2                           b2                                     t2
@@ -36007,86 +35848,24 @@ ld2                             br2                                             
                  b2                                    r1
      bl1 br1   bl2 br2                              ru1 rd1
 
-
-
-
-                                            ld2
-                                            lu2
-
-
-
-                                                               ld1
-                                                               lu1
-     tl1 tr1   tl2 tr2
-        t1        t2
-
-
-
-
-                                                left2
-
-
-
-
-                                                                   left1
+     tl1 tr1   tl2 tr2                      lu2                lu1
+        t1        t2                            left2              left1
+                                            ld2                ld1
                                  bl1 br1
-
-
-
-
-                                                                           tl1 tr1
-lu1
-
-
-
-
-                                                                              t1
+lu1                                                                        tl1 tr1
     left1
 ld1
-
-
-
-
-                                                        chip
-            chip     r1
+                                                                              t1
+            chip                                        chip
                           ru1
+                     r1
                           rd1
-
-
-
-
-                                 bl2 br2
-
-
-
-
-                                                                           tl2 tr2
-lu2
-
-
-
-
-                                   b2
-
-
-
-
-                                                                              t2
+lu2                                b2                                      tl2 tr2
     left2
-ld2
-
-
-
-
-                                                         r1
-                 b2
-     bl1 br1   bl2 br2
-
-
-
-
+ld2                              bl2 br2                                      t2
+                 b2                                      r1
+     bl1 br1   bl2 br2                                  ru1
                                                         rd1
-                                                        ru1
 --><img
     src="circuitikzmanual-images/image-959.svg"
     alt="(-tikz-&nbsp;diagram)"
@@ -37254,32 +37033,16 @@ that the main label has to be (counter-) rotated manually in this case.
     id="lateximage-circuitikzmanual-975"
     class="lateximagesource"
 ><!--
-8   7   6   5
-
-
-
-
-                        6
+8   7   6   5           6
                     7
+
+
     IC2
+                8           5
+                    IC3
+                1           4
 
-
-
-
-                            5
-                8
-
-
-
-                      3
-                    IC
-                            4
-                1
-
-
-
-                        3
-                    2
+                    2   3
 1   2   3   4
 --><img
     src="circuitikzmanual-images/image-975.svg"

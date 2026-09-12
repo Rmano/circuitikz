@@ -7,7 +7,7 @@
 (<a href=mailto:stefan.erhardt@fau.de target=-blank >stefan.erhardt@fau.de</a>)- Romano Giannetti (<a href=mailto:romano.giannetti@gmail.com target=-blank >romano.giannetti@gmail.com</a>)" />
 <meta name="generator" content="LaTeX Lwarp package" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CircuiTikZ-version 1.8.7-unreleased (2026/06/05) — Labels, voltages and currents</title>
+<title>CircuiTikZ-version 1.8.7 (2026/09/12) — Labels, voltages and currents</title>
 <link rel="stylesheet" type="text/css" href="ctikzcss.css" />
 
 <script>
@@ -240,7 +240,7 @@ Home</a></nav>
 
 <p>
 <span class="sidetocthetitle">CircuiTi<em>k</em>Z<br />
-version 1.8.7-unreleased (2026/06/05)</span>
+version 1.8.7 (2026/09/12)</span>
 </p>
 
 <p>
@@ -827,7 +827,7 @@ Index</a>
 <section class="textbody">
 
 <h1>CircuiTi<em>k</em>Z<br />
-version 1.8.7-unreleased (2026/06/05)</h1>
+version 1.8.7 (2026/09/12)</h1>
 
 <!--MathJax customizations:-->
 <div data-nosnippet
@@ -2223,17 +2223,10 @@ id="LWRindex-1232"></a><kbd>label/align</kbd> keys). Here are examples to see th
                   5
              -4
       0
-
-
-
-
- 45
-                      -90
-90
-                      35
+ 45                   -90
+90                    35
                            -1
-        5
-            180
+        5   180
       13
 --><img
     src="circuitikzmanual-images/image-998.svg"
@@ -2279,29 +2272,14 @@ id="LWRindex-1232"></a><kbd>label/align</kbd> keys). Here are examples to see th
     id="lateximage-circuitikzmanual-999"
     class="lateximagesource"
 ><!--
-      90
+      90   45
 
+135               0
 
-
-
-           45
-                  0
-
-
-
-13
-  5
-180
-
-
-
-
-                 -4
+180              -4
                  5
-           -90
-
-      35
   -1
+      35   -90
 --><img
     src="circuitikzmanual-images/image-999.svg"
     alt="(-tikz-&nbsp;diagram)"
@@ -2358,15 +2336,15 @@ class="latexlogosub">e</span>X</span></span>t you have to use <kbd>l</kbd> and <
     id="lateximage-circuitikzmanual-1000"
     class="lateximagesource"
 ><!--
-          RCC         RCC
- RCC                            RCC
+          R2           R6
+  R3                             R5
           4.7 kΩ     4.7 kΩ
 4.7 kΩ                         4.7 kΩ
                                         C=D   A=B
                                           Y   X
-           RCC      RCC
-   RCC
-           4.7 kΩ   4.7 kΩ     RCC
+           R1       R7
+     R4
+           4.7 kΩ   4.7 kΩ      R8
  4.7 kΩ
                               4.7 kΩ
 --><img
@@ -2388,16 +2366,16 @@ class="latexlogosub">e</span>X</span></span>t you have to use <kbd>l</kbd> and <
 <pre class="programlisting">
 \begin{circuitikz}[american]
     &percnt;
-    &percnt; default for l2 is: l2 halign=l, l2 valign=c. DO NOT USE the &lt;...&gt; notation
+    &percnt; the default for l2 is: l2 halign=l, l2 valign=c. DO NOT USE the &lt;...&gt; notation
     &percnt;
-    \draw (0,0) to[R, l2_=$R_{CC}$ and \SI{4.7}{k\ohm},             , l2 valign=t] ++(2,0);
-    \draw (0,0) to[R, l2_=$R_{CC}$ and \SI{4.7}{k\ohm},             ,            ] ++(0,2);
-    \draw (0,0) to[R, l2_=$R_{CC}$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=b] ++(-2,0);
-    \draw (0,0) to[R, l2_=$R_{CC}$ and \SI{4.7}{k\ohm}, l2 halign=r, l2 valign=c] ++(0,-2);
-    \draw (5,0) to[R, l2^=$R_{CC}$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=b] ++(2,0);
-    \draw (5,0) to[R, l2^=$R_{CC}$ and \SI{4.7}{k\ohm}, l2 halign=c,             ] ++(0,2);
-    \draw (5,0) to[R, l2^=$R_{CC}$ and \SI{4.7}{k\ohm},             , l2 valign=t] ++(-2,0);
-    \draw (5,0) to[R, l2^=$R_{CC}$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=t] ++(0,-2);
+    \draw (0,0) to[R, l2_=$R_1$ and \SI{4.7}{k\ohm},             , l2 valign=t] ++(2,0);
+    \draw (0,0) to[R, l2_=$R_2$ and \SI{4.7}{k\ohm},             ,            ] ++(0,2);
+    \draw (0,0) to[R, l2_=$R_3$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=b] ++(-2,0);
+    \draw (0,0) to[R, l2_=$R_4$ and \SI{4.7}{k\ohm}, l2 halign=r, l2 valign=c] ++(0,-2);
+    \draw (5,0) to[R, l2^=$R_5$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=b] ++(2,0);
+    \draw (5,0) to[R, l2^=$R_6$ and \SI{4.7}{k\ohm}, l2 halign=c,             ] ++(0,2);
+    \draw (5,0) to[R, l2^=$R_7$ and \SI{4.7}{k\ohm},             , l2 valign=t] ++(-2,0);
+    \draw (5,0) to[R, l2^=$R_8$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=t] ++(0,-2);
     \draw (10,2) to[R, l2={A=B} and X, a2={C=D} and Y] ++(0,-4);
 \end{circuitikz}
 </pre>
@@ -3117,12 +3095,7 @@ i1
    class="lateximagesource"
 ><!--
 v1
-     i1
-
-
-
-
-−
+−    i1
 +
 --><img
     src="circuitikzmanual-images/image-1033.svg"
@@ -3136,12 +3109,7 @@ v1
     class="lateximagesource"
 ><!--
      v1
-i1
-
-
-
-
-     +
+i1   +
      −
 --><img
     src="circuitikzmanual-images/image-1034.svg"
@@ -3155,12 +3123,7 @@ i1
     class="lateximagesource"
 ><!--
 v1
-     i1
-
-
-
-
-−
+−    i1
 +
 --><img
     src="circuitikzmanual-images/image-1035.svg"
@@ -3174,12 +3137,7 @@ v1
     class="lateximagesource"
 ><!--
      v1
-i1
-
-
-
-
-     +
+i1   +
      −
 --><img
     src="circuitikzmanual-images/image-1036.svg"
@@ -3565,12 +3523,8 @@ i1
    class="lateximagesource"
 ><!--
 v1
-     i1
 
-
-
-
-−
+−    i1
 +
 --><img
     src="circuitikzmanual-images/image-1057.svg"
@@ -3584,12 +3538,7 @@ v1
     class="lateximagesource"
 ><!--
      v1
-i1
-
-
-
-
-     +
+i1   +
      −
 --><img
     src="circuitikzmanual-images/image-1058.svg"
@@ -3603,12 +3552,8 @@ i1
     class="lateximagesource"
 ><!--
 v1
-     i1
 
-
-
-
-−
+−    i1
 +
 --><img
     src="circuitikzmanual-images/image-1059.svg"
@@ -3622,12 +3567,7 @@ v1
     class="lateximagesource"
 ><!--
      v1
-i1
-
-
-
-
-     +
+i1   +
      −
 --><img
     src="circuitikzmanual-images/image-1060.svg"
@@ -4515,8 +4455,6 @@ Notice that the option <kbd>override source vif</kbd> is “stronger” than the
     va
 
 
-
-
     −
     +
 +        −
@@ -4580,9 +4518,6 @@ Clearly, if you find yourself using the last component often, it is better to de
     va
 
     vb
-
-
-
     −
     +
 --><img
@@ -5129,10 +5064,6 @@ i1
     class="lateximagesource"
 ><!--
 10V
-
-
-
-
 −
 +
       i1
@@ -5177,12 +5108,8 @@ i1
     class="lateximagesource"
 ><!--
 10V
-
-
-
-
-+
 −
++
       i1
 --><img
     src="circuitikzmanual-images/image-1100.svg"
@@ -6188,10 +6115,6 @@ The following results from using the option <a id="LWRindex-1260"></a><kbd>ameri
     class="lateximagesource"
 ><!--
 a1
-
-
-
-
 −
 +
 --><img
@@ -7734,8 +7657,9 @@ order of style parameters can change the output<sup>140</sup> as you can see in 
     class="lateximagesource"
 ><!--
          −
-     +
-VP   −       VP
+
+     −
+VP   +       VP
 
          +
 --><img
@@ -7982,89 +7906,16 @@ L1                  V1                         dir: 45            V1            
 dir: 0              dir: 0                     anchor: mid        dir: 0                    anchor: mid        dir: 270
 anchor: -45         anchor: mid east                              anchor: mid east                             anchor: mid
           Lab
-                      L1                                             L1
-
-
-
-
-                                                             ab
-
-
-
-
-                                                                                                          ab
-                                       A                                             A
-
-
-
-
-                                                             L
-
-
-
-
-                                                                                                          L
-
+                      L1                                     ab      L1                                   ab
+                                       A                     L                       A                    L     L1              A
+                    a L2                                         a   L2                                       a
                                                                                                                 L2
-                                                                                                                L1
-
-
-                                                                                                                                A
-                    a L2                                             L2
-
-
-
-
-                                                                 a
-
-
-
-
-                                                                                                              a
-      ht
-                            V1                                           V1                                                  V1
-
-
-
-
-   ig
-
-
-
-
-                                                                                                 te
-                                                     t
+   ig ht                    V1                                           V1                                                  V1
               L1
-
-
-
-
-                                                  ar
-                            dir: 0                                       dir: 0                                              dir: 270
-
-
-
- ra
-
-
-
-
-                                                                                               ta
-              dir: 0                                         L1                                           L1
-
-
-
-
-                                                sm
-                            anchor: mid west                             anchor: mid west                                    anchor: mid
-
-st
-
-
-
-
-                                                                                             ro
-              anchor: 135                                    dir: 45                                      dir: 45
+                            dir: 0              sm                       dir: 0
+                                                                                                 te                          dir: 270
+ ra           dir: 0                              ar         L1                                ta         L1
+st            anchor: 135   anchor: mid west         t       dir: 45     anchor: mid west    ro           dir: 45            anchor: mid
                                                              anchor: mid                                  anchor: mid
 --><img
     src="circuitikzmanual-images/image-1157.svg"
@@ -8501,19 +8352,8 @@ Finally, as ever, generators are treated differently, but you have all your anch
        G1-Vlab                 G2-Vlab                G3-Vlab
            v                       v                    v
                                                        − +
-G1-Vfrom       G1-Vto   G2-Vfrom       G2-Vto   G3-Vfrom   G3-Vto
-
-
-
-
-           −
-           +
-
-
-
-
-                                   −
-                                   +
+G1-Vfrom   −   G1-Vto   G2-Vfrom   −   G2-Vto   G3-Vfrom   G3-Vto
+           +                       +
 --><img
     src="circuitikzmanual-images/image-1164.svg"
     alt="(-tikz-&nbsp;diagram)"
@@ -8601,6 +8441,9 @@ For example, you could like the voltage label oriented with the bipole:
     class="lateximagesource"
 ><!--
  vB
+
+
+
 vA
 --><img
     src="circuitikzmanual-images/image-1165.svg"
@@ -9130,12 +8973,7 @@ ir
      −         +
 R    uR   C    uC
      +         −
-
-
-
-
-                    i=0
-                L
+                L   i=0
 
               − uL +
 --><img
