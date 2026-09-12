@@ -197,7 +197,7 @@ instead of \texttt{circuitikz}. This is also advantageous for ``future resilienc
 
 A similar approach for \ConTeXt\ is available, with the file \texttt{t-circuitikzgit.tex}; the compatibility in this case is not guaranteed, but provided on a \emph{best effort} base.
 
-This manual has been typeset with \Circuitikz{} \pgfcircversion{} (\pgfcircversiondate) on \TikZ{} \pgfversion{} (\pgfversiondate).
+This manual has been typeset with \Circuitikz{} \pgfcircversion{} (\pgfcircversiondate) on \TikZ{} \pgfversion{} (\pgfversiondate), using global options \texttt{[\chosenvoltoption, siunitix]}.
 
 \subsection{Incompatible packages}\label{sec:incompatible-packages}
 
@@ -219,6 +219,8 @@ Finally, the \TikZ{} library \texttt{bending} is loaded by the package, and its 
 
 At the Friedrich-Alexander-Universität, a group of developers are implementing a graphical user interface to draw circuits with \Circuitikz{}.
 You can find more information \href{https://github.com/circuitikz/circuitikz/issues/782}{in this GitHub issue} or, better, on their \href{https://circuit2tikz.tf.fau.de/}{main site}. You can try out the GUI \href{https://circuit2tikz.tf.fau.de/designer/}{here}.
+
+A group at the University of Colorado Colorado Springs (UCCS) are building a cross-platform desktop editor called \href{https://github.com/whileman133/Heaviside}{Heaviside} to draw circuit diagrams with \Circuitikz{}. You draw the schematic on a grid and it generates the corresponding \Circuitikz{} code, with a live preview of the compiled figure. It integrates into \LaTeX{}, Overleaf, and LyX workflows. More information and downloads are on its \href{https://github.com/whileman133/Heaviside}{GitHub page}.
 
 \subsubsection{Extension packages}
 \label{sec:extension-packages}
@@ -391,8 +393,9 @@ Circuit people are very opinionated about their symbols. In order to satisfy the
 
 There are arguably way too many options in \Circuitikz, as you can see in the following list. Since version \texttt{1.0}, it is recommended to just use the basic ones --- voltage directions (you \textbf{should} specify one of them), \texttt{siunitx} (only for \LaTeX{}), the global style (\texttt{american} or \texttt{european}) and use styles (see~\ref{sec:styling}) for the remaining options.
 
-The standard options are set by historical reason, and reflect the preferences of the author that introduced them. For example you get this:
+The standard options are set by historical reason, and reflect the preferences of the author that introduced them. For example you get this (the default voltage orientation, see~\ref{curr-and-volt}, is \texttt{noold}) :
 
+\begingroup\ctikzset{voltage dir=noold}
 \begin{ctikzExample}
 \begin{circuitikz}
     \draw (0,0) to[R=2<\ohm>, i=?, v=84<\volt>] (2,0) --
@@ -400,25 +403,29 @@ The standard options are set by historical reason, and reflect the preferences o
     -- (0,0);
 \end{circuitikz}
 \end{ctikzExample}
+\endgroup
 
 Feel free to load the package with your own cultural options:
 
+\begingroup\ctikzset{voltage dir=RP, american}
 \begin{center}
     \begin{tabular}{ll}\toprule
         \LaTeX                & \ConTeXt \\ \midrule
-        \verb!\usepackage[american]{circuitikz}! & \verb!\usemodule[circuitikz][american]!\\
+        \scriptsize\verb!\usepackage[american, RPvoltages]{circuitikz}! &
+        \scriptsize\verb!\usemodule[circuitikz][american, RPvoltages]!\\
         \bottomrule
     \end{tabular}
 \end{center}
 
 \begin{ctikzExample}
 \begin{circuitikz}
-    [circuitikz/voltage=american, circuitikz/resistor=american] % line not printed
     \draw (0,0) to[R=2<\ohm>, i=?, v=84<\volt>] (2,0) --
     (2,2) to[V<=84<\volt>] (0,2)
     -- (0,0);
 \end{circuitikz}
 \end{ctikzExample}
+\endgroup
+
 
 \textbf{However}, most of the global package options are not available in \ConTeXt; in that case you can always use the appropriate \verb|\tikzset{}| or \verb|\IndexKey{}| command after loading the package.
 
@@ -500,11 +507,11 @@ Before even starting with  \Circuitikz{} you should be sure to have understood t
 \dots but obviously a good knowledge of \TikZ{} will help you a lot. Remember, a circuit drawn with \Circuitikz{} is nothing more than a \texttt{tikzpicture} with an (albeit powerful and extended) set of shapes and commodity macros.
 
 Said that, to draw a circuit, you have to load the  \Circuitikz{} package; this can be done with
-\begin{lstlisting}
-    \usepackage[siunitx, RPvoltages]{circuitikz}
+\begin{lstlisting}[escapechar=@]
+    \usepackage[siunitx, @\chosenvoltoption@]{circuitikz}
 \end{lstlisting}
-somewhere in your document preamble. It will load automatically the needed packages if not already done before.
-
+somewhere in your document preamble. It will load automatically the needed packages if not already done before. The manual has been printed supposing the options shown above.
+ 
 \subsection{Getting started with \Circuitikz: a current shunt}
 \label{sec:getting-started-with}
 
@@ -9252,16 +9259,16 @@ The \texttt{l2} and \texttt{a2} will only work in LaTeX because they use a \text
 \begin{ctikzExample}[varwidth=true, pos=t, keepspaces, basicstyle=\footnotesize\ttfamily]
 \begin{circuitikz}[american]
     %
-    % default for l2 is: l2 halign=l, l2 valign=c. DO NOT USE the <...> notation
+    % the default for l2 is: l2 halign=l, l2 valign=c. DO NOT USE the <...> notation
     %
-    \draw (0,0) to[R, l2_=$R_{CC}$ and \SI{4.7}{k\ohm},            , l2 valign=t] ++(2,0);
-    \draw (0,0) to[R, l2_=$R_{CC}$ and \SI{4.7}{k\ohm},            ,            ] ++(0,2);
-    \draw (0,0) to[R, l2_=$R_{CC}$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=b] ++(-2,0);
-    \draw (0,0) to[R, l2_=$R_{CC}$ and \SI{4.7}{k\ohm}, l2 halign=r, l2 valign=c] ++(0,-2);
-    \draw (5,0) to[R, l2^=$R_{CC}$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=b] ++(2,0);
-    \draw (5,0) to[R, l2^=$R_{CC}$ and \SI{4.7}{k\ohm}, l2 halign=c,            ] ++(0,2);
-    \draw (5,0) to[R, l2^=$R_{CC}$ and \SI{4.7}{k\ohm},            , l2 valign=t] ++(-2,0);
-    \draw (5,0) to[R, l2^=$R_{CC}$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=t] ++(0,-2);
+    \draw (0,0) to[R, l2_=$R_1$ and \SI{4.7}{k\ohm},            , l2 valign=t] ++(2,0);
+    \draw (0,0) to[R, l2_=$R_2$ and \SI{4.7}{k\ohm},            ,            ] ++(0,2);
+    \draw (0,0) to[R, l2_=$R_3$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=b] ++(-2,0);
+    \draw (0,0) to[R, l2_=$R_4$ and \SI{4.7}{k\ohm}, l2 halign=r, l2 valign=c] ++(0,-2);
+    \draw (5,0) to[R, l2^=$R_5$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=b] ++(2,0);
+    \draw (5,0) to[R, l2^=$R_6$ and \SI{4.7}{k\ohm}, l2 halign=c,            ] ++(0,2);
+    \draw (5,0) to[R, l2^=$R_7$ and \SI{4.7}{k\ohm},            , l2 valign=t] ++(-2,0);
+    \draw (5,0) to[R, l2^=$R_8$ and \SI{4.7}{k\ohm}, l2 halign=c, l2 valign=t] ++(0,-2);
     \draw (10,2) to[R, l2={A=B} and X, a2={C=D} and Y] ++(0,-4);
 \end{circuitikz}
 \end{ctikzExample}
